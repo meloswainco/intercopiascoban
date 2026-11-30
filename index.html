@@ -15,7 +15,6 @@
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="intercopias.css">
-    <link rel="stylesheet" href="navidad.css">
 
     <style>
         /* Transiciones para el rotador de texto */
@@ -40,45 +39,6 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #0058bc;
         }
-
-        /* Detalles de temporada, exclusivos de la página de inicio. */
-        .christmas-ornaments {
-            position: absolute;
-            inset: 0;
-            overflow: hidden;
-            pointer-events: none;
-        }
-
-        .christmas-sparkle {
-            position: absolute;
-            color: rgba(216, 226, 255, 0.65);
-            font-size: 13px;
-        }
-
-        .christmas-sparkle:first-of-type {
-            left: 14%;
-            bottom: 12%;
-        }
-
-        .christmas-sparkle:last-of-type {
-            right: 4%;
-            bottom: 18%;
-            font-size: 19px;
-        }
-
-        .christmas-message {
-            color: #e3edff;
-            font-size: 0.9375rem;
-            line-height: 1.5;
-            margin-bottom: 0.5rem;
-        }
-
-        .christmas-heading-mark {
-            color: #adc8f5;
-            font-size: 0.75em;
-            margin: 0 0.4em;
-        }
-
     </style>
 
     <script id="tailwind-config">
@@ -240,7 +200,7 @@
         </div>
     </header>
 
-    <main class="flex-grow pt-[68px]">
+    <main class="flex-grow pt-[76px]">
 
         <!-- Hero Section -->
         <section
@@ -250,10 +210,6 @@
                     style="background-image: url('hero.jpg'), url('https://lh3.googleusercontent.com/sitesv/APaQ0STXqv3KNu5_tO3Xl-m50LsfM41Ju8iRNEKVw9E1K2fxrRRMh05abPg9CJPWiQKZVEfSnX_uKnk2zGtC5-gZRAngzD3DGuh9FNQHiqmzH5vpVuj1GlzkFsZbGo_nUmQa77qncch_rmbVRbBCld_J_Ci2z9GD_6p2qm7MWyi1KH5GyH4NczVoMmhQJYdKvZTiU75jRzk-RAqv6EbK5QzMivsN2Oor3S8TSVqqiEE=w1280');">
                 </div>
                 <div class="absolute inset-0 bg-primary/80 backdrop-blur-sm"></div>
-                <div class="christmas-ornaments" aria-hidden="true">
-                    <i class="fa-solid fa-snowflake christmas-sparkle"></i>
-                    <i class="fa-solid fa-snowflake christmas-sparkle"></i>
-                </div>
             </div>
 
             <div
@@ -262,14 +218,13 @@
                 <!-- Columna Izquierda -->
                 <div class="text-center lg:text-left flex flex-col items-center lg:items-start lg:w-[55%]">
                     <span
-                        class="christmas-ice-label inline-block px-4 py-1 font-label-sm text-label-sm uppercase tracking-wider mb-stack-md">
+                        class="inline-block px-4 py-1 rounded-full bg-glass-white/10 text-inverse-primary border border-white/20 font-label-sm text-label-sm uppercase tracking-wider mb-stack-md backdrop-blur-md">
                         Centro de Servicios Integrales
                     </span>
                     <h1
                         class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl text-on-primary mb-stack-md uppercase leading-[1.1] tracking-tight text-shadow-xl">
                         Tu proyecto listo,<br class="hidden md:block"> impecable y a tiempo
                     </h1>
-                    <p class="christmas-message">¡Felices fiestas y un próspero 2027!</p>
                     <div class="font-body-lg text-body-lg text-primary-fixed-dim min-h-[40px] mb-stack-lg">
                         <span id="animated-subtitle" class="text-fade opacity-100 block font-medium">Calcula tu
                             presupuesto en segundos</span>
@@ -298,11 +253,11 @@
                             </a>
                         </article>
                         <article class="flex min-h-[164px] flex-col items-start gap-2 rounded-xl border border-white/20 bg-[#15263a]/85 p-3 text-white shadow-lg backdrop-blur-sm transition-colors hover:bg-[#1b3048]/90 sm:min-h-[176px] sm:p-4">
-                            <span class="inline-flex items-center rounded-full bg-white/15 px-2 py-1 text-[8px] font-bold uppercase tracking-wide text-blue-100 sm:text-[9px]">100% en línea · Q195</span>
+                            <span class="inline-flex items-center rounded-full bg-white/15 px-2 py-1 text-[8px] font-bold uppercase tracking-wide text-blue-100 sm:text-[9px]">Preinscripción abierta</span>
                             <h2 class="font-heading text-xs font-extrabold leading-tight text-white sm:text-sm">Curso práctico de empastado</h2>
-                            <p class="text-[9px] leading-snug text-white/80 sm:text-[10px]">Curso grabado para aprender desde cualquier lugar.</p>
-                            <a href="cursos.html" class="mt-auto inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-secondary px-2 py-2 text-center text-[9px] font-bold uppercase leading-tight text-white transition-colors hover:bg-secondary-container sm:text-[10px]">
-                                Ver curso <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                            <p class="text-[9px] leading-snug text-white/80 sm:text-[10px]">Noviembre y diciembre · 15 lugares por grupo.</p>
+                            <a href="cursos.html#grupos" class="mt-auto inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-secondary px-2 py-2 text-center text-[9px] font-bold uppercase leading-tight text-white transition-colors hover:bg-secondary-container sm:text-[10px]">
+                                Elegir grupo <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
                             </a>
                         </article>
                     </div>
@@ -315,9 +270,7 @@
         <section
             class="bg-secondary py-6 px-margin-mobile md:px-margin-page text-on-secondary text-center border-y border-secondary-fixed/20">
             <h2 class="font-headline-md text-headline-md leading-tight uppercase tracking-widest text-shadow">
-                <i class="fa-solid fa-snowflake christmas-heading-mark" aria-hidden="true"></i>
                 Tú pones el conocimiento, <span class="text-secondary-fixed-dim">nosotros el formato</span>
-                <i class="fa-solid fa-snowflake christmas-heading-mark" aria-hidden="true"></i>
             </h2>
         </section>
 
@@ -325,7 +278,6 @@
         <section id="servicios" class="py-section-gap-lg px-margin-mobile md:px-margin-page bg-surface">
             <div class="max-w-container-max mx-auto">
                 <div class="text-center mb-section-gap-md">
-                    <i class="fa-solid fa-snowflake text-secondary text-lg mb-3" aria-hidden="true"></i>
                     <h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm uppercase">Nuestros Servicios
                     </h2>
                     <p class="font-body-md text-body-md text-slate-gray max-w-2xl mx-auto">Un enfoque integral para
@@ -746,7 +698,6 @@
     <!-- Footer Unificado Intercopias -->
     <footer class="inco-footer">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p class="christmas-footer-greeting"><i class="fa-solid fa-snowflake mr-2" aria-hidden="true"></i>Intercopias Cobán les desea felices fiestas.</p>
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
                 <!-- Col 1: Marca & Resumen -->
                 <div class="md:col-span-1">
@@ -786,7 +737,7 @@
                         </li>
                         <li class="flex justify-between pt-1.5">
                             <span>Domingo</span>
-                            <span class="font-bold text-white">Cerrado</span>
+                            <span class="font-bold text-white">15:00 - 21:00</span>
                         </li>
                     </ul>
                 </div>
@@ -853,7 +804,7 @@
         const frases = [
             "Calcula tu presupuesto en segundos",
             "Aplicamos la normativa de tu universidad",
-            "Aprende empastado en línea por Q195"
+            "Inscríbete al taller de empastados"
         ];
         let indiceActual = 0;
         const elementoTexto = document.getElementById('animated-subtitle');

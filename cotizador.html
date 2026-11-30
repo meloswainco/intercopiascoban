@@ -12,7 +12,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="intercopias.css">
-    <link rel="stylesheet" href="navidad.css">
     
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
@@ -390,7 +389,7 @@
     </script>
 </head>
 
-<body class="text-gray-800 antialiased selection:bg-brand-blue selection:text-white pt-[68px]">
+<body class="text-gray-800 antialiased selection:bg-brand-blue selection:text-white pt-16">
 
     <!-- TopNavBar Unificada Intercopias -->
     <header class="inco-navbar">
@@ -466,7 +465,7 @@
     <header class="bg-[#001326] py-10 border-b-4 border-[#0058bc] relative overflow-hidden mt-1">
         <div class="absolute inset-0 bg-blue-900/10"></div>
         <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
-            <span class="christmas-ice-label text-xs font-semibold uppercase tracking-wider mb-2">Herramienta Oficial</span>
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-blue-200 text-xs font-semibold uppercase tracking-wider mb-2 border border-white/10">Herramienta Oficial</span>
             <h1 class="text-2xl md:text-4xl font-black text-white uppercase tracking-tight mb-2">Cotizador de impresión</h1>
             <p class="text-slate-300 font-medium text-xs md:text-sm max-w-xl mx-auto">Cotiza trabajos universitarios, impresión por volumen o combos de graduación.</p>
         </div>
@@ -530,7 +529,7 @@
                                     </label>
                                     <label class="option">
                                         <input type="radio" name="quality" value="optima">
-                                        <span><strong>Impresión digital por copia</strong></span>
+                                        <span><strong>Todos los ejemplares impresos</strong></span>
                                     </label>
                                 </div>
                             </fieldset>
@@ -540,7 +539,7 @@
                                 <div class="checks">
                                     <label class="check-row">
                                         <input type="checkbox" id="bindCopies">
-                                        <span>Empastar copias</span>
+                                        <span>¿Necesita empastado?</span>
                                     </label>
                                     <div class="field inline-quantity" id="bindingQuantityWrap" hidden>
                                         <label for="bindCopiesQty">Cantidad a empastar</label>
@@ -687,7 +686,6 @@
     <!-- Footer Unificado Intercopias -->
     <footer class="inco-footer">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p class="christmas-footer-greeting">Intercopias Cobán les desea felices fiestas.</p>
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
                 <!-- Col 1: Marca & Resumen -->
                 <div class="md:col-span-1">
@@ -727,7 +725,7 @@
                         </li>
                         <li class="flex justify-between pt-1.5">
                             <span>Domingo</span>
-                            <span class="font-bold text-white">Cerrado</span>
+                            <span class="font-bold text-white">15:00 - 21:00</span>
                         </li>
                     </ul>
                 </div>
@@ -859,7 +857,7 @@
                 document.getElementById("pageNote").textContent = "Incluye dictámenes.";
                 document.getElementById("pageNote").hidden = !physical;
                 document.getElementById("copiesLabel").textContent = combo
-                    ? "Copias a producir"
+                    ? "Cantidad de ejemplares"
                     : "Ejemplares";
 
                 if (combo && !bindCopiesInput.dataset.touched) {
