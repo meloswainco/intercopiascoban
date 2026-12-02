@@ -962,3 +962,35 @@ button:focus-visible,
     opacity: 1;
   }
 }
+
+/* --- Marca de agua: versión de prueba (quitar al entregar) --- */
+.demo-banner {
+  position: relative;
+  z-index: 60;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: #7a4a5e;
+  background: rgba(253, 202, 225, 0.55);
+  border-bottom: 1px solid rgba(122, 74, 94, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+.demo-watermark {
+  position: fixed;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 60;
+  padding: 0.3rem 0.7rem;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: rgba(122, 74, 94, 0.75);
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(122, 74, 94, 0.18);
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
