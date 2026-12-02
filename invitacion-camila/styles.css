@@ -665,6 +665,45 @@ figcaption {
   transform: scale(1.35);
 }
 
+.family-album {
+  background: var(--blush);
+}
+
+.family-album__intro {
+  width: min(100%, 800px);
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.family-album__intro p {
+  margin-top: 12px;
+  color: #583044;
+  font-size: clamp(1.05rem, 2.3vw, 1.25rem);
+}
+
+.family-album__photos {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  columns: 2;
+  column-gap: clamp(10px, 2vw, 22px);
+}
+
+.family-album__photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: clamp(10px, 2vw, 22px);
+  padding: clamp(5px, 0.8vw, 10px);
+  background: #fffafd;
+  break-inside: avoid;
+}
+
+@media (min-width: 700px) {
+  .family-album__photos {
+    columns: 4;
+  }
+}
+
 .blessing {
   background: var(--blush);
   text-align: center;
