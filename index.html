@@ -39,6 +39,89 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #0058bc;
         }
+
+        @media (max-width: 1023.98px) {
+            section.inco-feature-access {
+                padding-top: 12px;
+                padding-bottom: 12px;
+            }
+
+            article.inco-feature-card {
+                padding: 12px;
+                gap: 8px;
+            }
+
+            .inco-feature-card h2 {
+                font-size: 13px;
+                line-height: 1.25;
+            }
+
+            .inco-feature-card p:first-of-type {
+                display: none;
+            }
+
+            .inco-feature-card p:last-of-type {
+                font-size: 11px;
+                line-height: 1.4;
+            }
+
+            .inco-feature-card a {
+                padding: 8px;
+            }
+
+            a.inco-hero-quote {
+                left: 32px;
+                right: 32px;
+                max-width: 360px;
+                min-height: 44px;
+                margin-inline: auto;
+                padding: 10px 12px;
+                gap: 8px;
+                font-size: 13px;
+                color: #ffffff;
+                background-color: #0058bc;
+                box-shadow: 0 4px 12px rgba(0, 13, 33, 0.3);
+                touch-action: manipulation;
+                transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms ease;
+                animation: hero-quote-enter 240ms cubic-bezier(0.16, 1, 0.3, 1);
+            }
+
+            @keyframes hero-quote-enter {
+                from {
+                    opacity: 0.8;
+                    transform: translateY(6px) scale(0.97);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0) scale(1);
+                }
+            }
+
+            @media (hover: hover) and (pointer: fine) {
+                a.inco-hero-quote:hover:not(:active) {
+                    background-color: #004494;
+                    transform: translateY(-2px);
+                }
+            }
+
+            a.inco-hero-quote:active {
+                background-color: #004494;
+                transform: scale(0.96);
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                a.inco-hero-quote {
+                    animation: none;
+                    transition: background-color 160ms ease;
+                }
+
+                a.inco-hero-quote:hover:not(:active),
+                a.inco-hero-quote:active {
+                    transform: none;
+                }
+            }
+        }
+
     </style>
 
     <script id="tailwind-config">
@@ -200,69 +283,63 @@
         </div>
     </header>
 
-    <main class="flex-grow pt-[76px]">
+    <main class="flex-grow pt-[68px]">
 
         <!-- Hero Section -->
         <section
-            class="relative min-h-[68svh] flex items-center justify-center py-8 px-margin-mobile md:min-h-[80vh] md:px-margin-page md:py-section-gap-md overflow-hidden">
+            class="relative min-h-[50svh] flex items-center justify-center pt-6 pb-24 px-margin-mobile lg:min-h-[64vh] md:px-margin-page lg:py-section-gap-md overflow-hidden">
             <div class="absolute inset-0 z-0">
                 <div class="bg-cover bg-center w-full h-full"
                     style="background-image: url('hero.jpg'), url('https://lh3.googleusercontent.com/sitesv/APaQ0STXqv3KNu5_tO3Xl-m50LsfM41Ju8iRNEKVw9E1K2fxrRRMh05abPg9CJPWiQKZVEfSnX_uKnk2zGtC5-gZRAngzD3DGuh9FNQHiqmzH5vpVuj1GlzkFsZbGo_nUmQa77qncch_rmbVRbBCld_J_Ci2z9GD_6p2qm7MWyi1KH5GyH4NczVoMmhQJYdKvZTiU75jRzk-RAqv6EbK5QzMivsN2Oor3S8TSVqqiEE=w1280');">
                 </div>
-                <div class="absolute inset-0 bg-primary/80 backdrop-blur-sm"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-primary/70 via-primary/50 to-primary/70"></div>
             </div>
 
-            <div
-                class="relative z-10 w-full max-w-container-max mx-auto flex flex-col lg:flex-row items-center justify-between gap-10">
-
-                <!-- Columna Izquierda -->
-                <div class="text-center lg:text-left flex flex-col items-center lg:items-start lg:w-[55%]">
-                    <span
-                        class="inline-block px-4 py-1 rounded-full bg-glass-white/10 text-inverse-primary border border-white/20 font-label-sm text-label-sm uppercase tracking-wider mb-stack-md backdrop-blur-md">
-                        Centro de Servicios Integrales
-                    </span>
-                    <h1
-                        class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl text-on-primary mb-stack-md uppercase leading-[1.1] tracking-tight text-shadow-xl">
-                        Tu proyecto listo,<br class="hidden md:block"> impecable y a tiempo
-                    </h1>
-                    <div class="font-body-lg text-body-lg text-primary-fixed-dim min-h-[40px] mb-stack-lg">
-                        <span id="animated-subtitle" class="text-fade opacity-100 block font-medium">Calcula tu
-                            presupuesto en segundos</span>
-                    </div>
-                    <div class="grid w-full grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-2.5">
-                        <a href="cotizador.html" class="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg bg-white px-2.5 py-2 text-center text-[10px] font-bold text-primary shadow-sm transition-colors hover:bg-surface-container sm:min-h-12 sm:gap-2 sm:px-3 sm:py-2.5 sm:text-xs">
-                            <span class="material-symbols-outlined text-[17px]">calculate</span>
-                            <span>Cotizar combo de graduación</span>
-                        </a>
-                        <a href="#servicios" class="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg border border-white/35 bg-white/10 px-2.5 py-2 text-center text-[10px] font-bold text-white transition-colors hover:bg-white/15 sm:min-h-12 sm:gap-2 sm:px-3 sm:py-2.5 sm:text-xs">
-                            <span class="material-symbols-outlined text-[17px]">arrow_downward</span>
-                            <span>Ver servicios</span>
-                        </a>
-                    </div>
+            <div class="relative z-10 w-full max-w-4xl mx-auto text-center">
+                <h1
+                    class="font-display-xl text-[clamp(1.625rem,7.7vw,1.875rem)] sm:text-4xl lg:text-5xl xl:text-6xl font-black text-on-primary uppercase leading-[1.1] tracking-tight text-shadow-xl [text-wrap:balance]">
+                    Tu proyecto listo,<br class="hidden md:block"> impecable y a tiempo
+                </h1>
+                <div class="font-body-lg text-base md:text-lg text-primary-fixed-dim min-h-[40px] mt-stack-md">
+                    <span id="animated-subtitle" class="text-fade opacity-100 block font-medium text-shadow">Calcula tu
+                        presupuesto en segundos</span>
                 </div>
+            </div>
+            <a href="cotizador.html"
+                class="inco-hero-quote absolute bottom-5 left-5 right-5 z-10 inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-4 py-3 text-center text-sm font-bold text-[#002347] transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:left-8 md:right-8 lg:hidden">
+                Cotiza tu combo de graduación
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+        </section>
 
-                <!-- Accesos principales -->
-                <div class="lg:w-[40%] w-full max-w-md mx-auto lg:mx-0">
-                    <div class="grid grid-cols-2 gap-2.5 sm:gap-3">
-                        <article class="flex min-h-[164px] flex-col items-start gap-2 rounded-xl border border-white/20 bg-[#15263a]/85 p-3 text-white shadow-lg backdrop-blur-sm transition-colors hover:bg-[#1b3048]/90 sm:min-h-[176px] sm:p-4">
-                            <span class="inline-flex items-center rounded-full bg-secondary px-2 py-1 text-[8px] font-bold uppercase tracking-wide text-white sm:text-[9px]">Q770 · Pago único</span>
-                            <h2 class="font-heading text-xs font-extrabold leading-tight text-white sm:text-sm">Sistema POS para tu mostrador</h2>
-                            <p class="text-[9px] leading-snug text-white/80 sm:text-[10px]">Licencia perpetua, sin mensualidades.</p>
-                            <a href="pos_landing.html" class="mt-auto inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-secondary px-2 py-2 text-center text-[9px] font-bold uppercase leading-tight text-white transition-colors hover:bg-secondary-container sm:text-[10px]">
-                                Conocer POS <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-                            </a>
-                        </article>
-                        <article class="flex min-h-[164px] flex-col items-start gap-2 rounded-xl border border-white/20 bg-[#15263a]/85 p-3 text-white shadow-lg backdrop-blur-sm transition-colors hover:bg-[#1b3048]/90 sm:min-h-[176px] sm:p-4">
-                            <span class="inline-flex items-center rounded-full bg-white/15 px-2 py-1 text-[8px] font-bold uppercase tracking-wide text-blue-100 sm:text-[9px]">Preinscripción abierta</span>
-                            <h2 class="font-heading text-xs font-extrabold leading-tight text-white sm:text-sm">Curso práctico de empastado</h2>
-                            <p class="text-[9px] leading-snug text-white/80 sm:text-[10px]">Noviembre y diciembre · 15 lugares por grupo.</p>
-                            <a href="cursos.html#grupos" class="mt-auto inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-secondary px-2 py-2 text-center text-[9px] font-bold uppercase leading-tight text-white transition-colors hover:bg-secondary-container sm:text-[10px]">
-                                Elegir grupo <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-                            </a>
-                        </article>
-                    </div>
+        <section aria-label="Accesos destacados" class="inco-feature-access bg-white px-margin-mobile py-5 md:px-margin-page lg:py-6">
+            <div class="mx-auto grid max-w-container-max grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-6">
+                <div class="hidden flex-col items-start justify-center gap-3 lg:flex">
+                    <h2 class="font-heading text-xl font-extrabold leading-tight text-[#002347]">Cotiza tu combo de graduación</h2>
+                    <p class="text-sm leading-relaxed text-slate-600">Calcula tu presupuesto en segundos.</p>
+                    <a href="cotizador.html"
+                        class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#0058bc] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-[#004494] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0058bc]">
+                        Ir al cotizador <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
                 </div>
-
+                <article class="inco-feature-card flex min-w-0 flex-col gap-3 rounded-xl bg-[#002347] p-4 text-white lg:p-5">
+                    <h2 class="font-heading text-sm font-extrabold leading-snug lg:text-lg">Sistema POS para tu mostrador</h2>
+                    <p class="text-xs leading-relaxed text-blue-100 lg:text-sm">Licencia perpetua, sin mensualidades.</p>
+                    <p class="text-xs font-bold lg:text-sm">Q770 · Pago único</p>
+                    <a href="pos_landing.html"
+                        class="mt-auto inline-flex min-h-11 items-center justify-center rounded-lg bg-white px-3 py-2.5 text-center text-xs font-bold text-[#002347] transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:text-sm">
+                        Conocer POS
+                    </a>
+                </article>
+                <article class="inco-feature-card flex min-w-0 flex-col gap-3 rounded-xl bg-blue-50 p-4 text-[#002347] lg:p-5">
+                    <h2 class="font-heading text-sm font-extrabold leading-snug lg:text-lg">Curso práctico de empastados</h2>
+                    <p class="text-xs leading-relaxed text-[#003366] lg:text-sm">Curso grabado para aprender desde cualquier lugar.</p>
+                    <p class="text-xs font-bold lg:text-sm">100% en línea · Q195</p>
+                    <a href="cursos.html"
+                        class="mt-auto inline-flex min-h-11 items-center justify-center rounded-lg bg-[#0058bc] px-3 py-2.5 text-center text-xs font-bold text-white transition-colors hover:bg-[#004494] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0058bc] lg:text-sm">
+                        Ver curso
+                    </a>
+                </article>
             </div>
         </section>
 
@@ -274,165 +351,96 @@
             </h2>
         </section>
 
-        <!-- Ecosistema de Soluciones (Bento Grid) -->
-        <section id="servicios" class="py-section-gap-lg px-margin-mobile md:px-margin-page bg-surface">
+        <section id="servicios" aria-labelledby="servicios-heading" class="py-12 px-margin-mobile md:px-margin-page md:py-section-gap-md bg-surface">
             <div class="max-w-container-max mx-auto">
-                <div class="text-center mb-section-gap-md">
-                    <h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm uppercase">Nuestros Servicios
-                    </h2>
-                    <p class="font-body-md text-body-md text-slate-gray max-w-2xl mx-auto">Un enfoque integral para
-                        impulsar tu educación y tu negocio.</p>
+                <div class="text-center mb-8">
+                    <h2 id="servicios-heading" class="font-heading text-2xl md:text-3xl font-black text-primary mb-stack-sm">Servicios universitarios e institucionales</h2>
+                    <p class="font-body-md text-sm md:text-base text-slate-gray max-w-2xl mx-auto">Impresión, copias y acabados para tus tesis, trabajos y documentos.</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter">
-
-                    <!-- Pillar 1: Trabajos Universitarios -->
-                    <div class="md:col-span-8 rounded-xl p-8 border border-outline-variant/30 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 relative overflow-hidden group bg-cover bg-center"
+                <div class="flex flex-col gap-6">
+                    <div class="rounded-xl p-6 md:p-10 relative overflow-hidden bg-cover bg-center"
                         style="background-image: url('Impresiontesis.png');">
-                        <!-- Capa oscura degradada para asegurar la lectura del texto -->
-                        <div class="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/80 to-primary/10 z-0">
+                        <div class="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/85 to-primary/80 lg:to-primary/20 z-0">
                         </div>
 
                         <div class="relative z-10 h-full flex flex-col justify-center">
-                            <div
-                                class="w-12 h-12 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center mb-stack-md border border-white/20 shadow-sm">
-                                <span class="material-symbols-outlined text-inverse-primary">school</span>
-                            </div>
-                            <h3 class="font-headline-md text-headline-md text-on-primary mb-stack-sm drop-shadow-md">
-                                Impresión de Tesis y
-                                Formato</h3>
-                            <p
-                                class="font-body-md text-body-md text-primary-fixed-dim mb-stack-lg max-w-lg drop-shadow">
-                                Especialistas trabajos universitarios, combos de graduación y estilos de formato (Normas
-                                APA, Gordillo). Todo en un lugar, rapidez y precisión para que entregues sin
-                                complicaciones.
-                            </p>
+                            <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-on-primary mb-stack-sm">Impresión de tesis y empastados</h3>
+                            <p class="font-body-md text-sm md:text-base leading-relaxed text-primary-fixed-dim mb-stack-lg max-w-lg">
+                                Impresión de tesis, empastados y combos de graduación. Aplicación de normas APA,
+                                Gordillo y formato para trabajos universitarios.</p>
                             <div class="flex flex-wrap gap-4">
-                                <a class="inline-flex bg-secondary text-on-secondary px-6 py-2.5 rounded-lg font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-fixed-variant transition-colors items-center justify-center gap-2 shadow-lg"
+                                <a class="inline-flex min-h-11 bg-secondary text-on-secondary px-5 py-2.5 rounded-lg text-sm font-bold hover:bg-[#004494] transition-colors items-center justify-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                                     href="cotizador.html">
-                                    <span class="material-symbols-outlined text-[18px]">calculate</span> Cotizador
-                                    Online
+                                    <i class="fa-solid fa-calculator" aria-hidden="true"></i> Cotizar mi trabajo
                                 </a>
-                                <a class="inline-flex bg-transparent border border-white/30 text-on-primary px-6 py-2.5 rounded-lg font-label-md text-label-md hover:bg-white/10 transition-colors backdrop-blur-sm items-center justify-center gap-2 shadow-sm"
+                                <a class="inline-flex min-h-11 bg-transparent border border-white/30 text-on-primary px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-white/10 transition-colors items-center justify-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                                     href="normas.html">
-                                    <span class="material-symbols-outlined text-[18px]">format_align_left</span> Estilo
-                                    y Forma
+                                    Normas y formato <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Pillar 2: Academia -->
-                    <div class="md:col-span-4 rounded-xl p-8 shadow-lg hover:-translate-y-1 transition-transform duration-300 relative overflow-hidden flex flex-col bg-cover bg-center"
-                        style="background-image: url('indexcurso.png');">
-                        <!-- Capa oscura degradada de abajo hacia arriba para legibilidad -->
-                        <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/70 to-primary/20 z-0">
-                        </div>
-                        <div class="relative z-10 h-full flex flex-col">
-                            <div
-                                class="w-12 h-12 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center mb-stack-md border border-white/20 shadow-sm">
-                                <span class="material-symbols-outlined text-inverse-primary">history_edu</span>
-                            </div>
-                            <h3 class="font-headline-md text-headline-md text-on-primary mb-stack-sm drop-shadow-md">
-                                Cursos de
-                                Empastado</h3>
-                            <p
-                                class="font-body-md text-body-md text-primary-fixed-dim mb-stack-lg flex-grow drop-shadow">
-                                Curso en línea de empastado de pasta blanda. Aprende desde cualquier lugar a sumar este servicio a tu negocio.
-                            </p>
-                            <a class="inline-flex items-center text-inverse-primary font-label-md text-label-md hover:text-white transition-colors mt-auto drop-shadow-sm"
-                                href="cursos.html">
-                                Ver Cursos <span
-                                    class="material-symbols-outlined ml-1 text-[18px]">arrow_right_alt</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Pillar 3: Tech/PC -->
-                    <div class="md:col-span-6 group relative min-h-[300px] overflow-hidden rounded-xl shadow-sm transition-shadow hover:shadow-lg">
-                        <img src="Sopohome.jpg" alt="Mantenimiento de hardware con revisión de componentes internos de una computadora"
-                            class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]">
-                        <div class="absolute inset-0 bg-gradient-to-r from-[#001226]/95 via-[#002347]/85 to-[#002347]/45"></div>
-                        <div class="relative z-10 flex h-full min-h-[300px] flex-col items-start justify-end gap-stack-md p-8">
-                            <div class="w-12 h-12 rounded-lg border border-white/20 bg-white/10 flex items-center justify-center text-white backdrop-blur-sm">
-                                <span class="material-symbols-outlined">build</span>
-                            </div>
-                            <div>
-                                <h3 class="font-headline-md text-headline-md text-white mb-stack-sm">Servicio Técnico</h3>
-                                <p class="font-body-md text-body-md text-white/85 max-w-lg">
-                                    Diagnóstico, reparación y mantenimiento preventivo para impresoras y computadoras. Tu
-                                    equipo en las mejores manos.
-                                </p>
-                            </div>
-                            <a class="inline-flex items-center rounded-lg bg-white px-5 py-2.5 font-label-md text-label-md font-semibold text-primary transition-colors hover:bg-slate-100"
-                                href="tecnico.html">
-                                Solicitar Revisión <span
-                                    class="material-symbols-outlined ml-1 text-[18px]">arrow_right_alt</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Pillar 4: POS Banner -->
-                    <div class="md:col-span-6 grid min-h-[300px] grid-cols-1 overflow-hidden rounded-xl border border-outline-variant/30 bg-primary shadow-sm transition-shadow hover:shadow-md lg:grid-cols-[minmax(0,1fr)_144px]">
-                        <div class="flex flex-col items-start justify-center gap-stack-md p-8">
-                            <span class="inline-block rounded-full border border-white/20 bg-white/10 px-3 py-1 font-label-sm text-label-sm uppercase tracking-wider text-white">
-                                Para tu negocio
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                        <a href="cotizador.html"
+                            class="flex min-w-0 items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0058bc]">
+                            <span class="flex h-16 w-16 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-[#0058bc]">
+                                <i class="fa-solid fa-print text-2xl" aria-hidden="true"></i>
                             </span>
-                            <div>
-                                <h3 class="font-headline-md text-headline-md text-white mb-stack-sm">Sistema POS</h3>
-                                <p class="font-body-md text-body-md text-primary-fixed-dim">
-                                    Software de facturación e inventario potente y sin mensualidades.
-                                </p>
-                            </div>
-                            <a class="inline-flex items-center justify-center gap-2 rounded-lg bg-secondary px-5 py-2.5 font-label-md text-label-md font-semibold text-on-secondary transition-colors hover:bg-secondary-container"
-                                href="pos_landing.html">
-                                <span class="material-symbols-outlined text-[18px]">rocket_launch</span> Descubrir POS
-                            </a>
-                        </div>
-                        <div class="flex items-center justify-center border-t border-white/10 bg-white/5 p-8 lg:border-l lg:border-t-0 lg:p-4">
-                            <div class="flex h-28 w-28 items-center justify-center rounded-2xl bg-white p-3 shadow-lg">
-                                <img src="posincologo.ico" alt="Identidad visual del sistema POS Intercopias"
-                                    width="256" height="256" class="h-full w-full object-contain">
-                            </div>
-                        </div>
+                            <span class="min-w-0 flex-1">
+                                <span class="block font-heading text-sm font-extrabold text-primary">Impresión y copias</span>
+                                <span class="mt-1 block text-xs leading-relaxed text-slate-600">Documentos y trabajos por volumen. Cotiza tu impresión.</span>
+                            </span>
+                            <i class="fa-solid fa-arrow-right shrink-0 text-[#0058bc]" aria-hidden="true"></i>
+                        </a>
+                        <button type="button" onclick="openModal('modal-encuadernado')"
+                            class="flex min-w-0 items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0058bc]">
+                            <img src="ruleta1.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-lg object-cover">
+                            <span class="min-w-0 flex-1">
+                                <span class="block font-heading text-sm font-extrabold text-primary">Encuadernados</span>
+                                <span class="mt-1 block text-xs leading-relaxed text-slate-600">Espiral plástico y metálico para tus trabajos. Ver opciones.</span>
+                            </span>
+                            <i class="fa-solid fa-arrow-right shrink-0 text-[#0058bc]" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" onclick="openModal('modal-discos')"
+                            class="flex min-w-0 items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 text-left transition-colors hover:bg-blue-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0058bc]">
+                            <img src="ruleta2.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-lg object-cover">
+                            <span class="min-w-0 flex-1">
+                                <span class="block font-heading text-sm font-extrabold text-primary">Discos con portada y escaneos</span>
+                                <span class="mt-1 block text-xs leading-relaxed text-slate-600">CD/DVD y digitalización de documentos. Ver opciones.</span>
+                            </span>
+                            <i class="fa-solid fa-arrow-right shrink-0 text-[#0058bc]" aria-hidden="true"></i>
+                        </button>
                     </div>
 
                 </div>
             </div>
         </section>
 
-        <!-- Más Soluciones (Modals Area) -->
-        <section class="py-12 bg-surface-bright border-t border-outline-variant/20 overflow-hidden">
+        <section aria-labelledby="otros-servicios-heading" class="py-12 bg-surface-bright border-t border-outline-variant/20 overflow-hidden">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-page">
                 <div class="text-center mb-8">
-                    <h3 class="text-headline-md font-headline-md text-primary uppercase tracking-tight mb-2">Más
-                        Soluciones en Intercopias</h3>
-                    <p class="text-body-md text-slate-gray">Todo lo que necesitas para tu oficina o estudio en un solo
-                        lugar.</p>
+                    <h2 id="otros-servicios-heading" class="font-heading text-2xl font-black text-primary mb-2">Otros servicios en Intercopias</h2>
+                    <p class="text-sm md:text-base text-slate-gray">Servicio técnico, papeles especiales y trámites web.</p>
                 </div>
 
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <button onclick="openModal('modal-encuadernado')"
-                        class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/30 hover:border-secondary hover:shadow-md transition-all text-center group flex flex-col items-center justify-center">
-                        <div
-                            class="w-full aspect-square mb-3 rounded-lg overflow-hidden border border-outline-variant/20">
-                            <img src="ruleta1.jpg" alt="Encuadernados"
-                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                                onerror="this.src='https://placehold.co/400x400/003366/FFFFFF?text=Encuadernados'">
+                    <div class="col-span-2 relative min-h-[220px] md:min-h-[300px] overflow-hidden rounded-xl">
+                        <img src="Sopohome.jpg" alt="Mantenimiento de hardware con revisión de componentes internos de una computadora"
+                            loading="lazy" class="absolute inset-0 h-full w-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-r from-[#001226]/95 via-[#002347]/85 to-[#002347]/45"></div>
+                        <div class="relative z-10 flex h-full flex-col items-start justify-end gap-stack-md p-6 md:p-8">
+                            <div>
+                                <h3 class="font-heading text-xl font-extrabold text-white mb-stack-sm">Servicio técnico</h3>
+                                <p class="text-sm leading-relaxed text-white/85 max-w-lg">Diagnóstico, reparación y mantenimiento preventivo para impresoras y computadoras.</p>
+                            </div>
+                            <a class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                                href="tecnico.html">
+                                Solicitar revisión <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </a>
                         </div>
-                        <h4 class="font-label-md text-on-surface text-xs md:text-sm uppercase">Encuadernados</h4>
-                    </button>
-
-                    <button onclick="openModal('modal-discos')"
-                        class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/30 hover:border-secondary hover:shadow-md transition-all text-center group flex flex-col items-center justify-center">
-                        <div
-                            class="w-full aspect-square mb-3 rounded-lg overflow-hidden border border-outline-variant/20">
-                            <img src="ruleta2.jpg" alt="Discos y Escaneos"
-                                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                                onerror="this.src='https://placehold.co/400x400/003366/FFFFFF?text=Discos'">
-                        </div>
-                        <h4 class="font-label-md text-on-surface text-xs md:text-sm uppercase">Discos y Escaneos</h4>
-                    </button>
+                    </div>
 
                     <button onclick="openModal('modal-papeles')"
                         class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/30 hover:border-secondary hover:shadow-md transition-all text-center group flex flex-col items-center justify-center">
@@ -510,15 +518,14 @@
                         class="w-14 h-14 bg-white rounded-full flex items-center justify-center text-secondary mx-auto shadow-sm mb-2">
                         <span class="material-symbols-outlined text-3xl">album</span>
                     </div>
-                    <h3 class="font-headline-md text-primary uppercase tracking-tight text-lg">Grabación y
-                        Digitalización</h3>
+                    <h3 class="font-headline-md text-primary uppercase tracking-tight text-lg">Discos con portada y escaneos</h3>
                 </div>
                 <div class="p-6">
                     <ul class="space-y-3 text-body-md text-on-surface-variant">
                         <li class="flex gap-2"><span
                                 class="material-symbols-outlined text-success-green text-[20px] mt-0.5">check_circle</span>
-                            <span><strong>Tesis en CD/DVD:</strong> Informes de graduación entregados en sobre blanco
-                                con ventana.</span>
+                            <span><strong>Tesis en CD/DVD con portada:</strong> Informes de graduación entregados en
+                                sobre blanco con ventana.</span>
                         </li>
                         <li class="flex gap-2"><span
                                 class="material-symbols-outlined text-success-green text-[20px] mt-0.5">check_circle</span>
@@ -737,7 +744,7 @@
                         </li>
                         <li class="flex justify-between pt-1.5">
                             <span>Domingo</span>
-                            <span class="font-bold text-white">15:00 - 21:00</span>
+                            <span class="font-bold text-white">Cerrado</span>
                         </li>
                     </ul>
                 </div>
@@ -804,7 +811,7 @@
         const frases = [
             "Calcula tu presupuesto en segundos",
             "Aplicamos la normativa de tu universidad",
-            "Inscríbete al taller de empastados"
+            "Impresión para estudiantes e instituciones"
         ];
         let indiceActual = 0;
         const elementoTexto = document.getElementById('animated-subtitle');
